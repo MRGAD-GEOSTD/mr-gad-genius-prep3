@@ -452,3 +452,7 @@ h1, h2, h3, h4 { font-family: 'Aref Ruqaa', 'Tajawal', serif; font-weight: 700; 
   box-shadow: 0 10px 24px rgba(13,23,48,.28); }
 #coach::after { content: ''; display: block; width: 56px; height: 56px; border-radius: 50%;
   background: url('gad-face.jpg') center/cover no-repeat, #16233F; border: 2px solid var(--brass); }
+
+/* الكفر فيه كل النصوص، فمنعرضش فوقه طبقة نص تانية */
+.cover-poster .cover-ov { display: none !important; }
+.cover-poster img { aspect-ratio: 3 / 4; }
